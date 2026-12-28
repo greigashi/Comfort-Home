@@ -1,0 +1,16 @@
+{
+  "name": "Comfort Home",
+  "private": true,
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite"
+  },
+  "dependencies": {
+    "react": "^19",
+    "react-dom": "^19",
+    "vite": "^7",
+    "@fontsource/dm-sans": "^5",
+    "@fontsource/bodoni-moda": "^5",
+    "react-icons": "^5"
+  }
+}
